@@ -1,0 +1,3 @@
+# cut out every finished illustration; stand-ins fill the rest until GPT delivers
+cd "$(dirname "$0")"; CUT=/Users/a2t/Desktop/IRIS/2026_IRIS_VDO-MicroLeraning/00_Plan/domain-themes-B/cutout
+for p in home:08 profile:08 assess:02 gap:07 project:07 verify:01 passport:03 explore:02 quiz:06 team:08; do n=${p%%:*}; if [ -f art/$n-clean.png ]; then echo clean $n; continue; fi; if [ -f art/$n-v1.png ]; then [ -f art/$n-cut.png ] || $CUT art/$n-v1.png art/$n-cut.png; ffmpeg -v error -y -i art/$n-cut.png -vf scale=760:-2 img/p-$n.png; echo real $n; else cp img/cut${p##*:}.png img/p-$n.png; echo standin $n; fi; done

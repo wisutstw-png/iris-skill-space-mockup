@@ -1,0 +1,6 @@
+# working files from image generation (large) and leftover test browser profile
+art/
+undefined/
+.DS_Store
+.env*
+__pycache__/

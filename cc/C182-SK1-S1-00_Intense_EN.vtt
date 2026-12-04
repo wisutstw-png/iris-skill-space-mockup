@@ -1,0 +1,271 @@
+WEBVTT
+
+00:00:00.385 --> 00:00:06.062
+Hello. Today we'll learn how to prepare prompts and context so AI works toward your goal.
+
+00:00:06.112 --> 00:00:11.349
+This episode has three parts: first, why this matters;
+
+00:00:11.399 --> 00:00:17.838
+second, how to do it; and third, try it yourself, with examples using your organization's AI assistant.
+
+00:00:17.888 --> 00:00:21.547
+By the end, you'll be able to explain what AI needs to know before it starts,
+
+00:00:21.597 --> 00:00:27.567
+write a prompt with every element in place, and build ready-made prompts for your own routine work.
+
+00:00:27.617 --> 00:00:30.450
+Let's start with part one: why this matters.
+
+00:00:30.500 --> 00:00:38.851
+Every Friday, Kan, a procurement officer, spends about three hours reading dozens of emails from 12 suppliers to write a progress summary
+
+00:00:38.901 --> 00:00:43.641
+for Bella, head of procurement, to use in Monday's production planning meeting.
+
+00:00:43.691 --> 00:00:51.396
+Bella only wants to know three things: which suppliers delivered on time, which have problems, and what needs a decision or follow-up.
+
+00:00:51.446 --> 00:00:54.874
+This week, Kan decides to get AI to help.
+
+00:00:54.924 --> 00:01:00.166
+He copies the text from all the emails, pastes it into AI and types, "Please summarize this."
+
+00:01:00.216 --> 00:01:05.306
+In seconds, he gets two pages in email order, with every detail.
+
+00:01:05.356 --> 00:01:12.989
+But it doesn't say which suppliers have problems, has no follow-up list, and the language isn't right for a report to a manager.
+
+00:01:13.039 --> 00:01:17.250
+Kan spends almost another hour reading, sorting and rewriting.
+
+00:01:17.300 --> 00:01:19.160
+The problem is what the AI was given.
+
+00:01:19.210 --> 00:01:27.214
+Compare the two. In Kan's head: Bella is the reader, she uses the report on Monday, she wants the problem suppliers first,
+
+00:01:27.264 --> 00:01:32.057
+and she prefers tables. What the AI sees is a pile of emails and one short sentence.
+
+00:01:32.107 --> 00:01:40.063
+So the AI has to guess, and plays it safe by summarizing everything. It's like handing work to a new colleague without explaining anything.
+
+00:01:40.113 --> 00:01:42.859
+AI only knows what you tell it.
+
+00:01:42.909 --> 00:01:45.560
+So before asking AI to do anything, prepare three things.
+
+00:01:45.610 --> 00:01:55.087
+First, the Goal: what you want AI to do and what you'll use the result for. For example, a status summary so your manager can decide in Monday's meeting.
+
+00:01:55.137 --> 00:02:03.565
+Second, the Context: who the reader is, how much they already know, and where the information comes from.
+
+00:02:03.615 --> 00:02:13.180
+Third, the Expectation: what the output should look like, how long it should be, and what to do if information is unclear, for example, flag it for checking instead of guessing.
+
+00:02:13.230 --> 00:02:17.643
+These three parts don't need to be long, but they must be clear.
+
+00:02:17.693 --> 00:02:25.408
+Kan rewrites his prompt: "Prepare this week's supplier progress report for the head of procurement, for Monday morning's meeting.
+
+00:02:25.458 --> 00:02:32.681
+Summarize it as a four-column table, no more than one page. Use only information from the attached emails, and if anything is unclear, flag it for checking."
+
+00:02:32.731 --> 00:02:41.250
+The result is a one-page table where the problem suppliers stand out at once, with unclear entries flagged.
+
+00:02:41.300 --> 00:02:46.217
+This time, Kan checks it in under ten minutes.
+
+00:02:46.267 --> 00:02:52.904
+So the difference isn't how long the prompt is. It's how clear the information AI needs is.
+
+00:02:52.954 --> 00:02:55.888
+But good context doesn't mean including everything you have.
+
+00:02:55.938 --> 00:03:02.213
+The emails Kan pasted may contain contacts' personal phone numbers, confidential unit prices or contract terms.
+
+00:03:02.263 --> 00:03:10.417
+So use only tools your organization has approved, remove information you don't need before pasting it into AI, and include only information you're allowed to share.
+
+00:03:10.467 --> 00:03:18.850
+Even anonymized data must still follow company policy. If you're not sure, always ask your manager or the data owner first.
+
+00:03:18.900 --> 00:03:23.102
+Now part two: how to do it. To write a complete prompt every time,
+
+00:03:23.152 --> 00:03:29.223
+use the six-element structure. One, Role: the perspective AI works from.
+
+00:03:29.273 --> 00:03:34.343
+Two, Context: describe the situation and give information about the reader.
+
+00:03:34.393 --> 00:03:42.520
+Three, Task: use a clear verb, such as summarize, draft or compare.
+
+00:03:42.570 --> 00:03:46.605
+Four, Output Format: what the result should look like and how long it should be.
+
+00:03:46.655 --> 00:03:51.344
+Five, Constraints: what AI must and must not do.
+
+00:03:51.394 --> 00:03:57.816
+And six, Verification Criteria: what counts as an acceptable result.
+
+00:03:57.866 --> 00:04:00.332
+Let's build Kan's prompt line by line.
+
+00:04:00.382 --> 00:04:09.287
+Role: procurement reporting assistant. Context: the head of procurement uses this report to track deliveries before the production planning meeting.
+
+00:04:09.337 --> 00:04:13.872
+Task: summarize each supplier's status from the attached emails.
+
+00:04:13.922 --> 00:04:18.780
+Format: a four-column table, no more than one page, with problem suppliers at the top.
+
+00:04:18.830 --> 00:04:23.612
+Constraints: use only information in the emails, add no other facts, and leave out prices.
+
+00:04:23.662 --> 00:04:28.404
+Verification criteria: all 12 suppliers covered, and anything unclear marked for checking.
+
+00:04:28.454 --> 00:04:34.290
+The prompt is only six lines, but Kan gets work he can pass on after just a few minutes of checking.
+
+00:04:34.340 --> 00:04:43.876
+If you need an exact format, attach an example, such as the table header and one sample row. AI will see right away the length and wording you want.
+
+00:04:43.926 --> 00:04:53.178
+Once a prompt gives you good results, save it as a Prompt Template, with blanks for the details that change, such as the date range and supplier list.
+
+00:04:53.228 --> 00:04:59.339
+And if the result still isn't what you want, don't start over. Say clearly what to change and why,
+
+00:04:59.389 --> 00:05:05.156
+for example, "Shorten the issue column to one line, because my manager reads it on a phone."
+
+00:05:05.206 --> 00:05:09.543
+Your organization's AI assistant can make preparing prompts even faster and more complete.
+
+00:05:09.593 --> 00:05:17.938
+First, have AI ask you before it writes. For example, type: "Ask me one question at a time to write a six-element prompt for the supplier report."
+
+00:05:17.988 --> 00:05:26.278
+AI will ask who the reader is, what it's for, what format you want, and what information is off-limits, then draft the prompt for you.
+
+00:05:26.328 --> 00:05:36.703
+Second, set up a workspace for a routine task, with standing instructions and a good sample report. Each week, you just attach the new data without retyping the context.
+
+00:05:36.753 --> 00:05:46.599
+These options depend on which AI assistant features your organization has turned on. People still need to give accurate information and always check results against the real data.
+
+00:05:46.649 --> 00:05:53.628
+Part three: try it yourself. A supplier delivered raw materials five days late, which could affect next week's production plan.
+
+00:05:53.628 --> 00:06:00.173
+Kan needs to draft an email asking the supplier to confirm a new delivery date, but all his prompt says is "Write me a follow-up email."
+
+00:06:00.173 --> 00:06:07.862
+If you'd like to complete this prompt with all six elements yourself first, pause now. When you're ready, let's look at a model answer.
+
+00:06:08.048 --> 00:06:17.693
+Here's a model answer. Role: procurement assistant. Context: a supplier we've worked with for three years delivered raw materials five days late, which could affect the production plan.
+
+00:06:17.743 --> 00:06:21.254
+Task: an email asking them to confirm a new date.
+
+00:06:21.304 --> 00:06:26.424
+Format: a short email with a subject line, a body, and what we need them to reply with by a set date.
+
+00:06:26.474 --> 00:06:33.687
+Constraints: polite, no blame, and no prices, contract terms or unconfirmed dates.
+
+00:06:33.737 --> 00:06:37.114
+Verification criteria: it's instantly clear what we ask and by when.
+
+00:06:37.164 --> 00:06:42.761
+Your wording may differ. What matters is that the prompt has all six parts.
+
+00:06:42.811 --> 00:06:49.005
+Compare the two emails. The one from the old prompt is long and roundabout, and asks for no clear date.
+
+00:06:49.055 --> 00:06:54.816
+The new one is short, states the problem directly and asks for a reply by tomorrow.
+
+00:06:54.866 --> 00:06:57.624
+But looking good doesn't mean it's ready to send.
+
+00:06:57.674 --> 00:07:04.388
+Kan still checks the recipient's name and the number of days late, and whether the tone suits a long-standing supplier.
+
+00:07:04.438 --> 00:07:11.433
+If something is wrong, tell AI precisely, for example, change "significantly delayed" to "delayed by five days."
+
+00:07:11.483 --> 00:07:16.193
+Before using any prompt, ask yourself four questions. One: is it clear?
+
+00:07:16.243 --> 00:07:22.011
+Would someone else know what to do from reading it? Two: does it include all six elements?
+
+00:07:22.061 --> 00:07:26.580
+Three: is it safe? Are the data and tools approved and verifiable?
+
+00:07:26.630 --> 00:07:33.653
+Four: are there criteria for a usable result? If you can't answer any of these yet, fix the prompt before using it.
+
+00:07:33.703 --> 00:07:38.485
+You can put this skill to work at your job within one week.
+
+00:07:38.535 --> 00:07:46.424
+One, choose one recurring task with a clear pattern, such as a weekly report, a follow-up email or meeting notes.
+
+00:07:46.474 --> 00:07:54.053
+Two, write a six-element prompt and check it with the four questions. Three, test it with an approved tool at least twice.
+
+00:07:54.103 --> 00:08:02.890
+Four, record how long the task took the old way and the new way with AI, including checking and fixing, and what you had to fix.
+
+00:08:02.940 --> 00:08:08.505
+Expect to make some fixes in the first round, but the second round should take noticeably less checking time.
+
+00:08:08.555 --> 00:08:13.282
+You'll end up with a ready-made prompt and a before-and-after record.
+
+00:08:13.332 --> 00:08:22.661
+If you're staff, do your first one with your manager. If you're senior staff, do it on your own and be able to explain why you included each part.
+
+00:08:22.711 --> 00:08:31.686
+To sum up, after this episode you should be able to: one, explain what AI needs to know before it starts: the goal, context and expectations;
+
+00:08:31.736 --> 00:08:36.930
+two, write prompts using all six elements and check them with the four questions before using them; and three,
+
+00:08:36.980 --> 00:08:43.720
+build ready-made prompts for your own routine work, using your organization's AI assistant to help prepare them.
+
+00:08:43.770 --> 00:08:50.951
+If you're a manager, you can coach your team in four steps. One, pick one routine task everyone on the team does.
+
+00:08:51.001 --> 00:08:59.282
+Two, run a 30-minute prompt clinic where everyone writes a six-element prompt, then pairs up to review with the four questions.
+
+00:08:59.332 --> 00:09:06.412
+Three, collect the prompts that work into a team template library. And four, every two weeks, review the time saved and what still needs fixing.
+
+00:09:06.462 --> 00:09:15.490
+Have new staff do it alongside you first, and ask senior staff to explain the reasoning behind each part and review their colleagues' prompts.
+
+00:09:15.540 --> 00:09:16.750
+AI only knows what you tell it.
+
+00:09:16.800 --> 00:09:23.114
+Prepare clear prompts and check before you use them, and AI will give you back time for more important work.

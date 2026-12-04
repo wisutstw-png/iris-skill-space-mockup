@@ -1,0 +1,8 @@
+cd "$(dirname "$0")"; X="python3 tmo.py 600 $HOME/.claude/skills/codex-image/scripts/codex-image.sh"
+B="An original adorable mascot kitten for a learning platform: round chubby soft 3D clay style, cream-white fur with light-grey ear tips and tail tip, big round head, huge sparkling dark eyes, tiny pink nose, rosy cheeks, little smile, four short stubby legs, fluffy curled tail, wearing a small navy-blue collar with a tiny round silver tag. Soft studio lighting. Full body fully visible with wide empty margin on all sides, nothing cropped. Plain even solid flat pale grey background, no floor, no cast shadow. No text, letters, numbers or logos. Exactly four legs, one tail, correct anatomy."
+for r in $(seq 1 20); do
+[ -f art/cat-sit-v1.png ] || $X -p "$B Pose: sitting upright facing the camera, one front paw raised waving hello, happy face." -a 1:1 -o art -n cat-sit-v1 </dev/null >art/cat-sit.log 2>&1
+if [ -f art/cat-sit-v1.png ]; then
+[ -f art/cat-walk-v1.png ] || $X -p "The exact same kitten as in the attached picture (same fur, face, collar, proportions). $B Pose: pure side view facing left, standing mid-stride walking, tail up, cheerful." -r art/cat-sit-v1.png -a 1:1 -o art -n cat-walk-v1 </dev/null >art/cat-walk.log 2>&1
+[ -f art/cat-play-v1.png ] || $X -p "The exact same kitten as in the attached picture (same fur, face, collar, proportions). $B Pose: facing the camera in a playful stretch, front paws forward and low, bottom up, tail up, joyful closed-eye smile." -r art/cat-sit-v1.png -a 1:1 -o art -n cat-play-v1 </dev/null >art/cat-play.log 2>&1
+fi; [ $(ls art/cat-*-v1.png 2>/dev/null | wc -l) -ge 3 ] && break; perl -e "sleep 60"; done; ls art/cat-*-v1.png
